@@ -1,0 +1,53 @@
+# Memperbarui bagian "Tech stack" di README profil secara otomatis.
+# Skrip membaca semua repository publik, mendeteksi bahasa, framework, dan tools,
+# lalu menulis ulang bagian di antara penanda TECH-STACK:START dan TECH-STACK:END.
+# Commit hanya dibuat bila ada teknologi yang berubah.
+name: Update tech stack
+
+on:
+  schedule:
+    - cron: "30 23 * * *" # setiap hari pukul 06.30 WIB
+  workflow_dispatch: # bisa dijalankan manual dari tab Actions
+  push:
+    branches: [main]
+    paths:
+      - ".github/tech-stack.json"
+      - "scripts/update_tech_stack.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tech-stack
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Jalankan test skrip
+        run: python -m unittest discover -s scripts
+
+      - name: Deteksi tech stack dan perbarui README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_tech_stack.py --user "${{ github.repository_owner }}"
+
+      - name: Commit bila README berubah
+        run: |
+          if git diff --quiet README.md; then
+            echo "Tidak ada perubahan tech stack."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: perbarui tech stack otomatis"
+          git push
