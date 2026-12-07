@@ -1,0 +1,3 @@
+# Hasil kompilasi Python saat test dijalankan di laptop
+__pycache__/
+*.pyc

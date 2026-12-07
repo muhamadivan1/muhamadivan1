@@ -1,0 +1,168 @@
+{
+  "_catatan": "Konfigurasi pembaruan tech stack otomatis. Ubah file ini untuk menambah teknologi baru, mengecualikan repo, atau menambah tools yang tidak bisa dideteksi dari kode.",
+
+  "exclude_repos": ["devlearn", "muhamadivan1"],
+  "min_language_share": 0.05,
+  "recent_days": 60,
+  "ignore_languages": ["Batchfile", "Makefile", "Procfile", "Dockerfile", "Smarty", "Jinja", "Mako", "Roff"],
+
+  "categories": [
+    "Languages",
+    "Backend & APIs",
+    "Frontend",
+    "Data & machine learning",
+    "Databases",
+    "Testing",
+    "CI/CD & deployment",
+    "Design, docs & tools",
+    "AI tools"
+  ],
+
+  "technologies": {
+    "Python": { "category": "Languages", "color": "3776AB", "logo": "python" },
+    "Go": { "category": "Languages", "color": "00ADD8", "logo": "go" },
+    "PHP": { "category": "Languages", "color": "777BB4", "logo": "php" },
+    "JavaScript": { "category": "Languages", "color": "F7DF1E", "logo": "javascript", "logo_color": "black" },
+    "TypeScript": { "category": "Languages", "color": "3178C6", "logo": "typescript" },
+    "Rust": { "category": "Languages", "color": "000000", "logo": "rust" },
+    "Java": { "category": "Languages", "color": "ED8B00", "logo": "openjdk" },
+    "Kotlin": { "category": "Languages", "color": "7F52FF", "logo": "kotlin" },
+    "Dart": { "category": "Languages", "color": "0175C2", "logo": "dart" },
+    "C#": { "category": "Languages", "color": "512BD4", "logo": "dotnet" },
+    "Shell": { "category": "Languages", "color": "4EAA25", "logo": "gnubash" },
+    "HTML": { "category": "Frontend", "color": "E34F26", "logo": "html5" },
+    "CSS": { "category": "Frontend", "color": "1572B6", "logo": "css3" },
+    "Blade": { "category": "Frontend", "color": "F05340", "logo": "laravel" },
+    "Jupyter Notebook": { "category": "Data & machine learning", "color": "F37626", "logo": "jupyter" },
+
+    "FastAPI": { "category": "Backend & APIs", "color": "009688", "logo": "fastapi" },
+    "Flask": { "category": "Backend & APIs", "color": "000000", "logo": "flask" },
+    "Django": { "category": "Backend & APIs", "color": "092E20", "logo": "django" },
+    "Laravel": { "category": "Backend & APIs", "color": "FF2D20", "logo": "laravel" },
+    "SQLAlchemy": { "category": "Backend & APIs", "color": "D71F00", "logo": "sqlalchemy" },
+    "Express": { "category": "Backend & APIs", "color": "000000", "logo": "express" },
+    "NestJS": { "category": "Backend & APIs", "color": "E0234E", "logo": "nestjs" },
+    "Gin": { "category": "Backend & APIs", "color": "008ECF", "logo": "go" },
+    "chi": { "category": "Backend & APIs", "color": "00ADD8", "logo": "go" },
+    "Axum": { "category": "Backend & APIs", "color": "000000", "logo": "rust" },
+    "Actix Web": { "category": "Backend & APIs", "color": "000000", "logo": "rust" },
+    "Tokio": { "category": "Backend & APIs", "color": "000000", "logo": "rust" },
+    "Modbus TCP": { "category": "Backend & APIs", "color": "555555" },
+    "REST API": { "category": "Backend & APIs", "color": "0A66C2", "logo": "openapiinitiative" },
+    "Odoo": { "category": "Backend & APIs", "color": "714B67", "logo": "odoo" },
+
+    "React": { "category": "Frontend", "color": "20232A", "logo": "react", "logo_color": "61DAFB" },
+    "Next.js": { "category": "Frontend", "color": "000000", "logo": "nextdotjs" },
+    "Vue": { "category": "Frontend", "color": "4FC08D", "logo": "vuedotjs" },
+    "Vite": { "category": "Frontend", "color": "646CFF", "logo": "vite" },
+    "Tailwind CSS": { "category": "Frontend", "color": "06B6D4", "logo": "tailwindcss" },
+    "Leaflet": { "category": "Frontend", "color": "199900", "logo": "leaflet" },
+    "Recharts": { "category": "Frontend", "color": "22B5BF" },
+    "SheetJS": { "category": "Frontend", "color": "217346" },
+
+    "scikit-learn": { "category": "Data & machine learning", "color": "F7931E", "logo": "scikitlearn" },
+    "pandas": { "category": "Data & machine learning", "color": "150458", "logo": "pandas" },
+    "NumPy": { "category": "Data & machine learning", "color": "013243", "logo": "numpy" },
+    "PyTorch": { "category": "Data & machine learning", "color": "EE4C2C", "logo": "pytorch" },
+    "TensorFlow": { "category": "Data & machine learning", "color": "FF6F00", "logo": "tensorflow" },
+    "Matplotlib": { "category": "Data & machine learning", "color": "11557C" },
+    "Streamlit": { "category": "Data & machine learning", "color": "FF4B4B", "logo": "streamlit" },
+
+    "PostgreSQL": { "category": "Databases", "color": "4169E1", "logo": "postgresql" },
+    "MySQL": { "category": "Databases", "color": "4479A1", "logo": "mysql" },
+    "SQLite": { "category": "Databases", "color": "003B57", "logo": "sqlite" },
+    "MongoDB": { "category": "Databases", "color": "47A248", "logo": "mongodb" },
+    "Redis": { "category": "Databases", "color": "DC382D", "logo": "redis" },
+
+    "pytest": { "category": "Testing", "color": "0A9EDC", "logo": "pytest" },
+    "PHPUnit": { "category": "Testing", "color": "3C9CD7", "logo": "php" },
+    "Vitest": { "category": "Testing", "color": "6E9F18", "logo": "vitest" },
+    "Jest": { "category": "Testing", "color": "C21325", "logo": "jest" },
+    "Playwright": { "category": "Testing", "color": "2EAD33", "logo": "playwright" },
+    "k6": { "category": "Testing", "color": "7D64FF", "logo": "k6" },
+
+    "GitHub Actions": { "category": "CI/CD & deployment", "color": "2088FF", "logo": "githubactions" },
+    "GitLab CI": { "category": "CI/CD & deployment", "color": "FC6D26", "logo": "gitlab" },
+    "Docker": { "category": "CI/CD & deployment", "color": "2496ED", "logo": "docker" },
+    "Render": { "category": "CI/CD & deployment", "color": "46E3B7", "logo": "render", "logo_color": "black" },
+    "Vercel": { "category": "CI/CD & deployment", "color": "000000", "logo": "vercel" },
+    "GitHub Pages": { "category": "CI/CD & deployment", "color": "222222", "logo": "githubpages" },
+
+    "UML": { "category": "Design, docs & tools", "color": "2C2D72", "logo": "uml" },
+    "BPMN": { "category": "Design, docs & tools", "color": "FF6600" },
+    "Mermaid": { "category": "Design, docs & tools", "color": "FF3670", "logo": "mermaid" },
+    "Postman": { "category": "Design, docs & tools", "color": "FF6C37", "logo": "postman" },
+    "Git": { "category": "Design, docs & tools", "color": "F05032", "logo": "git" },
+    "VS Code": { "category": "Design, docs & tools", "color": "007ACC", "logo": "visualstudiocode" },
+    "Figma": { "category": "Design, docs & tools", "color": "F24E1E", "logo": "figma" },
+    "Jira": { "category": "Design, docs & tools", "color": "0052CC", "logo": "jira" },
+    "Notion": { "category": "Design, docs & tools", "color": "000000", "logo": "notion" },
+    "Primavera P6": { "category": "Design, docs & tools", "color": "C74634", "logo": "oracle" },
+
+    "Claude": { "category": "AI tools", "color": "D97757", "logo": "claude" },
+    "Gemini": { "category": "AI tools", "color": "8E75B2", "logo": "googlegemini" },
+    "IBM Granite": { "category": "AI tools", "color": "054ADA", "logo": "ibm" },
+    "OpenAI API": { "category": "AI tools", "color": "412991", "logo": "openai" },
+    "LangChain": { "category": "AI tools", "color": "1C3C3C", "logo": "langchain" },
+    "Hugging Face": { "category": "AI tools", "color": "FFD21E", "logo": "huggingface", "logo_color": "black" }
+  },
+
+  "manifest_rules": [
+    {
+      "files": ["requirements*.txt", "pyproject.toml", "Pipfile"],
+      "packages": {
+        "fastapi": "FastAPI", "flask": "Flask", "django": "Django", "sqlalchemy": "SQLAlchemy",
+        "scikit-learn": "scikit-learn", "sklearn": "scikit-learn", "pandas": "pandas", "numpy": "NumPy",
+        "torch": "PyTorch", "tensorflow": "TensorFlow", "matplotlib": "Matplotlib", "streamlit": "Streamlit",
+        "pytest": "pytest", "playwright": "Playwright", "psycopg": "PostgreSQL", "psycopg2": "PostgreSQL",
+        "psycopg2-binary": "PostgreSQL", "pymysql": "MySQL", "redis": "Redis", "pymongo": "MongoDB",
+        "openai": "OpenAI API", "langchain": "LangChain", "transformers": "Hugging Face"
+      }
+    },
+    {
+      "files": ["package.json"],
+      "packages": {
+        "react": "React", "next": "Next.js", "vue": "Vue", "vite": "Vite", "tailwindcss": "Tailwind CSS",
+        "leaflet": "Leaflet", "react-leaflet": "Leaflet", "recharts": "Recharts", "xlsx": "SheetJS",
+        "express": "Express", "@nestjs/core": "NestJS", "typescript": "TypeScript",
+        "vitest": "Vitest", "jest": "Jest", "@playwright/test": "Playwright", "openai": "OpenAI API"
+      }
+    },
+    {
+      "files": ["go.mod"],
+      "packages": {
+        "github.com/gin-gonic/gin": "Gin", "github.com/go-chi/chi": "chi",
+        "github.com/simonvetter/modbus": "Modbus TCP", "github.com/goburrow/modbus": "Modbus TCP",
+        "github.com/jackc/pgx": "PostgreSQL", "github.com/lib/pq": "PostgreSQL",
+        "github.com/go-sql-driver/mysql": "MySQL", "modernc.org/sqlite": "SQLite", "github.com/mattn/go-sqlite3": "SQLite"
+      }
+    },
+    {
+      "files": ["composer.json"],
+      "packages": { "laravel/framework": "Laravel", "phpunit/phpunit": "PHPUnit" }
+    },
+    {
+      "files": ["Cargo.toml"],
+      "packages": { "axum": "Axum", "actix-web": "Actix Web", "tokio": "Tokio" }
+    }
+  ],
+
+  "file_signals": {
+    ".github/workflows/": "GitHub Actions",
+    ".gitlab-ci.yml": "GitLab CI",
+    "Dockerfile": "Docker",
+    "docker-compose.yml": "Docker",
+    "compose.yaml": "Docker",
+    "render.yaml": "Render",
+    "vercel.json": "Vercel",
+    "__manifest__.py": "Odoo",
+    ".k6.js": "k6",
+    ".bpmn": "BPMN"
+  },
+
+  "always_show": [
+    "REST API", "MySQL", "PostgreSQL", "k6",
+    "UML", "BPMN", "Mermaid", "Postman", "Git", "VS Code", "Figma", "Jira", "Notion", "Primavera P6",
+    "Claude", "Gemini", "IBM Granite"
+  ]
+}
