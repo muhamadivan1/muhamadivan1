@@ -31,6 +31,8 @@ I also bring hands-on experience in project operations and HR, so I care about s
 
 ### 🛠️ Tech stack
 
+<!-- Bagian di antara dua penanda ini ditulis ulang otomatis oleh .github/workflows/tech-stack.yml. Jangan edit manual. Ubah .github/tech-stack.json bila ingin menambah tools. -->
+<!-- TECH-STACK:START -->
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
@@ -83,6 +85,7 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
+<!-- TECH-STACK:END -->
 
 ---
 
