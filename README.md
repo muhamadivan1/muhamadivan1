@@ -103,9 +103,9 @@ I also bring hands-on experience in project operations and HR, so I care about s
 **Other**<br>
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 
-🆕 **Recently picked up:** Tokio, Rust, Axum, Docker, Go, Vitest, Render, GitHub Actions, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, Jest, Next.js, FastAPI, TypeScript, Matplotlib, Recharts
+🆕 **Recently picked up:** Tokio, Axum, Rust, Go, Docker, Render, Vitest, GitHub Actions, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, Matplotlib, Next.js, Recharts, Jest, TypeScript, FastAPI
 
-<sub>Detected automatically from 23 public repositories by a GitHub Action. Last change: 07 Dec 2026.</sub>
+<sub>Detected automatically from 23 public repositories by a GitHub Action. Last change: 08 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
