@@ -37,9 +37,9 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Backend & APIs**<br>
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
@@ -103,9 +103,9 @@ I also bring hands-on experience in project operations and HR, so I care about s
 **Other**<br>
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 
-🆕 **Recently picked up:** Tokio, Axum, Rust, Go, Docker, Render, Vitest, GitHub Actions, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, Matplotlib, Next.js, Recharts, Jest, TypeScript, FastAPI
+🆕 **Recently picked up:** Tokio, Rust, Axum, Docker, Go, Vitest, GitHub Actions, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, TypeScript, FastAPI, Next.js, Matplotlib, Jest, Recharts
 
-<sub>Detected automatically from 23 public repositories by a GitHub Action. Last change: 08 Dec 2026.</sub>
+<sub>Detected automatically from 24 public repositories by a GitHub Action. Last change: 09 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
