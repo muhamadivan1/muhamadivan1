@@ -145,15 +145,15 @@ More projects, documentation, and live demos: **[muhamadivan1.github.io](https:/
 ### 📚 Publications
 
 **Journal articles & conference papers**
-- **Backend Architectures for IoT Integration in Remote Patient Monitoring Systems: A Systematic Literature Review.** 2024 4th International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS), IEEE, 2024. *The literature foundation of my master's thesis.*
-- **Implementation of MVC Architecture on RESTful API for Monitoring Covid-19 Patient Condition Parameters using Laravel Framework with Waterfall Method.** Proceedings of ICOEINS 2023, Atlantis Press (Springer Nature), pp. 258–270. [DOI](https://doi.org/10.2991/978-94-6463-340-5_23)
-- **Internet of Things for Urban Infrastructure: Applications, Challenges, and Future Directions. A Review.** AQILA Journal, 2(2), 71–84, 2025. [DOI](https://doi.org/10.62123/aqila.v2i2.102)
-- **Leveraging ICT to Enhance Bioenergy Production from Agricultural Waste: A Systematic Review.** Gunung Djati Conference Series, 61(1), 77–88, 2025. [DOI](https://doi.org/10.15575/gdcs.v61i1.3269)
-- **Business Process Management in IT Company: Systematic Literature Review.** SITEKNIK, 1(2), 57–67, 2024. [DOI](https://doi.org/10.5281/zenodo.14715015)
+- **Backend Architectures for IoT Integration in Remote Patient Monitoring Systems: A Systematic Literature Review.** 2024 4th International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS), IEEE, 2024. [DOI](https://doi.org/10.1109/ICE3IS62977.2024.10775905) *The literature foundation of my master's thesis.*
+- **Implementation of MVC Architecture on RESTful API for Monitoring Covid-19 Patient Condition Parameters using Laravel Framework with Waterfall Method.** Proceedings of ICOEINS 2023, Atlantis Press (Springer Nature), pp. 258-270. [DOI](https://doi.org/10.2991/978-94-6463-340-5_23)
+- **Internet of Things for Urban Infrastructure: Applications, Challenges, and Future Directions. A Review.** AQILA Journal, 2(2), 71-84, 2025. [DOI](https://doi.org/10.62123/aqila.v2i2.102)
+- **Leveraging ICT to Enhance Bioenergy Production from Agricultural Waste: A Systematic Review.** Gunung Djati Conference Series, 61(1), 77-88, 2025. [DOI](https://doi.org/10.15575/gdcs.v61i1.3269)
+- **Business Process Management in IT Company: Systematic Literature Review.** SITEKNIK, 1(2), 57-67, 2024. [DOI](https://doi.org/10.5281/zenodo.14715015)
 
 **Books (co-author)**
-- **ChatGPT dan Etika dalam Kecerdasan Buatan.** Yayasan Kita Menulis, 2025.
-- **Fundamental Kecerdasan Buatan: Dari Generatif AI ke Sistem Agentik.** 2025.
+- **Fundamental Kecerdasan Buatan: Dari Generatif AI ke Sistem Agentik.** Yayasan Kita Menulis, 2025. ISBN 978-623-113-792-0. [Publisher page](https://kitamenulis.id/2025/03/25/fundamental-kecerdasan-buatan-dari-generatif-ai-ke-sistem-agentik/)
+- **ChatGPT dan Etika dalam Kecerdasan Buatan.** Yayasan Kita Menulis, 2025. ISBN 978-623-113-806-4. [Publisher page](https://kitamenulis.id/2025/04/11/chatgpt-dan-etika-dalam-kecerdasan-buatan%E2%81%A0/)
 
 ---
 
