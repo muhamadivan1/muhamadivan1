@@ -129,7 +129,7 @@ More projects, documentation, and live demos: **[muhamadivan1.github.io](https:/
 ### 🎓 Education
 
 **Telkom University**, Bandung
-- Master of Information Systems (Enterprise System Development), GPA 3.66/4.00, 2023 to 2026
+- Master of Information Systems, GPA 3.66/4.00, 2023 to 2026
 - Bachelor of Information Systems, GPA 3.78/4.00, 2019 to 2023
 
 ### 🏅 Certifications & training
