@@ -101,11 +101,12 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
 
 **Other**<br>
+![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 
-🆕 **Recently picked up:** Tokio, Rust, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, Jest, TypeScript, Next.js, Matplotlib, Recharts, FastAPI
+🆕 **Recently picked up:** TeX, Tokio, Axum, Rust, Docker, Go, GitHub Actions, Render, Vitest, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, Next.js, Jest, FastAPI, Recharts, TypeScript, Matplotlib
 
-<sub>Detected automatically from 28 public repositories by a GitHub Action. Last change: 16 Dec 2026.</sub>
+<sub>Detected automatically from 30 public repositories by a GitHub Action. Last change: 17 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
