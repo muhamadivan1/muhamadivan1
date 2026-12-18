@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ivan 👋</h1>
 
 <p align="center">
-  <b>Software, AI, & &amp; Data Integration Engineer</b><br>
+  <b>Software, AI, &amp; Data Integration Engineer</b><br>
   Master of Information Systems, Telkom University · Bandung, Indonesia
 </p>
 
