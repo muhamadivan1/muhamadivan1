@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ivan 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; Data Integration Engineer</b><br>
+  <b>Software, AI, & &amp; Data Integration Engineer</b><br>
   Master of Information Systems, Telkom University · Bandung, Indonesia
 </p>
 
@@ -136,10 +136,10 @@ More projects, documentation, and live demos: **[muhamadivan1.github.io](https:/
 
 | Credential | Issuer | Year |
 |---|---|---|
+| HR Staff Competency Certificate (Staf SDM) | BNSP | 2026 |
 | IBM Granite for Software Development (3 credentials) | IBM SkillsBuild | 2025 |
 | Artificial Intelligence with Machine Learning in Java | Oracle Academy | 2024 |
 | Primavera P6 Professional Project Management Fundamentals | Oracle Academy | 2024 |
-| HR Staff Competency Certificate (Staf SDM) | BNSP | 2026 |
 | Generasi GIGIH 2.0, Frontend Engineering | YABB & GoTo | 2022 |
 | Memulai Pemrograman dengan Python | Dicoding | 2021 |
 
