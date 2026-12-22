@@ -106,9 +106,9 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 
-🆕 **Recently picked up:** Playwright, Express, TeX, Tokio, Axum, Rust, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Next.js, Matplotlib, FastAPI, Jest, Recharts
+🆕 **Recently picked up:** Playwright, Express, TeX, Tokio, Axum, Rust, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, Next.js, Recharts, Matplotlib, FastAPI, TypeScript, Jest
 
-<sub>Detected automatically from 33 public repositories by a GitHub Action. Last change: 21 Dec 2026.</sub>
+<sub>Detected automatically from 34 public repositories by a GitHub Action. Last change: 22 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
