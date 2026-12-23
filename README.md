@@ -35,8 +35,8 @@ I also bring hands-on experience in project operations and HR, so I care about s
 <!-- TECH-STACK:START -->
 **Languages**<br>
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -57,8 +57,8 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 **Data & machine learning**<br>
@@ -106,9 +106,9 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 
-🆕 **Recently picked up:** Playwright, Express, TeX, Tokio, Axum, Rust, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, Next.js, Recharts, Matplotlib, FastAPI, TypeScript, Jest
+🆕 **Recently picked up:** Playwright, Express, TeX, Tokio, Rust, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Jest, FastAPI, Next.js, Recharts, Matplotlib
 
-<sub>Detected automatically from 34 public repositories by a GitHub Action. Last change: 22 Dec 2026.</sub>
+<sub>Detected automatically from 35 public repositories by a GitHub Action. Last change: 23 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
