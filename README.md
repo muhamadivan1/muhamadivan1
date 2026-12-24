@@ -53,11 +53,11 @@ I also bring hands-on experience in project operations and HR, so I care about s
 **Frontend**<br>
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
@@ -106,9 +106,9 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 
-🆕 **Recently picked up:** Playwright, Express, TeX, Tokio, Rust, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Jest, FastAPI, Next.js, Recharts, Matplotlib
+🆕 **Recently picked up:** Playwright, Express, TeX, Rust, Tokio, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Jest, FastAPI, Recharts, Matplotlib, Next.js
 
-<sub>Detected automatically from 35 public repositories by a GitHub Action. Last change: 23 Dec 2026.</sub>
+<sub>Detected automatically from 36 public repositories by a GitHub Action. Last change: 24 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
