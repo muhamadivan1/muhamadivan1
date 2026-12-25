@@ -35,8 +35,8 @@ I also bring hands-on experience in project operations and HR, so I care about s
 <!-- TECH-STACK:START -->
 **Languages**<br>
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -44,6 +44,7 @@ I also bring hands-on experience in project operations and HR, so I care about s
 **Backend & APIs**<br>
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white)
 ![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=white)
@@ -103,12 +104,12 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
 
 **Other**<br>
-![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
+![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 
-🆕 **Recently picked up:** Playwright, Express, TeX, Rust, Tokio, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Jest, FastAPI, Recharts, Matplotlib, Next.js
+🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Tokio, Rust, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, TypeScript, FastAPI, Matplotlib, Jest, Next.js, Recharts
 
-<sub>Detected automatically from 36 public repositories by a GitHub Action. Last change: 24 Dec 2026.</sub>
+<sub>Detected automatically from 37 public repositories by a GitHub Action. Last change: 25 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
