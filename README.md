@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ivan 👋</h1>
 
 <p align="center">
-  <b>Software, AI, &amp; Data Integration Engineer</b><br>
+  <b>Full-Stack Developer · Business Systems &amp; API Integration</b><br>
   Master of Information Systems, Telkom University · Bandung, Indonesia
 </p>
 
@@ -9,23 +9,92 @@
   <a href="https://muhamadivan1.github.io"><img src="https://img.shields.io/badge/Portfolio-muhamadivan1.github.io-0F766E?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/muhamadivan/"><img src="https://img.shields.io/badge/LinkedIn-muhamadivan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:muhammadivan174@gmail.com"><img src="https://img.shields.io/badge/Email-muhammadivan174%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <!-- Ganti GANTI_ID_SCHOLAR dengan ID dari alamat profil Google Scholar (bagian setelah user=), lalu hapus tanda komentar di baris bawah -->
-  <!-- <a href="https://scholar.google.com/citations?user=GANTI_ID_SCHOLAR"><img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a> -->
+  <a href="https://scholar.google.com/citations?user=MrBEKDIAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
 </p>
 
 ---
 
 ### About me
 
-I build APIs and data pipelines that connect systems that were never designed to talk to each other. My master's thesis, **Flowbeat**, unifies data from different medical devices into one canonical data model for remote patient monitoring. I have published five scientific papers, including an IEEE conference paper on backend architectures for IoT-based patient monitoring, and co-authored two books on artificial intelligence. Beyond the thesis, I have applied the same adapter pattern to network telemetry (AIOps) and power distribution monitoring.
+I build the systems a company runs on: approvals, stock, sales, invoicing, and support tickets. I also build the APIs that let those systems share data. My background is in information systems, so I start from the business process (PRD, UML, BPMN) and work down to the database and the interface.
 
-I also bring hands-on experience in project operations and HR, so I care about software that real people can use, with clear documentation (PRD, UML, BPMN) and automated tests behind it.
+My master's thesis, **Flowbeat**, brings readings from different medical devices into one canonical data model for remote patient monitoring. I have published five scientific papers, including an IEEE conference paper on backend architectures for patient monitoring, and co-authored two books on artificial intelligence. I have also worked in project operations and HR, which helps when the users are not technical.
 
-- 🔭 **Building:** monitoring and integration tools for the power distribution domain (Python, Go, React)
-- 🌱 **Learning:** Go, React, and machine learning for operations
-- 🤖 **Working style:** AI-assisted development, with every change reviewed and covered by tests
+**What I can help with**
+
+| Area | What that means | See it in |
+|---|---|---|
+| **Business applications** | Role-based access, approval workflows, audit trails, reports | [Accounting](https://github.com/muhamadivan1/faktur-akuntansi), [CRM](https://github.com/muhamadivan1/crm-penjualan), [Inventory](https://github.com/muhamadivan1/inventori-gudang), [Helpdesk](https://github.com/muhamadivan1/helpdesk-it) |
+| **API & data integration** | Adapters that turn different formats into one data model | [Flowbeat](https://github.com/muhamadivan1/flowbeat-tesis), [Pantau Distribusi](https://github.com/muhamadivan1/pantau-distribusi) |
+| **ERP customization** | Odoo 19 modules with portal, reports, and tests | [Penerbitan Jurnal](https://github.com/muhamadivan1/odoo-penerbitan-jurnal) |
+| **AI features in business apps** | Answers that cite their source and respect access rights | [Lembar](https://github.com/muhamadivan1/lembar-tanya-dokumen), [AutoAdvisor](https://github.com/muhamadivan1/autoadvisor) |
+
+- 🔭 **Building:** business apps with Laravel and Vue, Odoo 19 modules, and document Q&A with RAG
+- 🌱 **Learning:** Odoo, Go, Rust, and how to evaluate AI answers
+- 🤖 **Working style:** AI-assisted development with Claude, backed by automated tests and written design decisions
 - 🗣️ **Spoken languages:** Indonesian (native), English (upper-intermediate)
-- 🤝 **Open to:** backend engineering, system integration, data, and IT project roles
+- 🤝 **Open to:** full-stack or backend developer, Odoo/ERP developer, system integration, and IT system analyst roles
+
+---
+
+### 📌 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Flowbeat**](https://github.com/muhamadivan1/flowbeat-tesis) | Master's thesis. API adapter with a canonical data model that integrates data from two Omron blood pressure monitors for remote patient monitoring. Built with Design Science Research, tested with PHPUnit and k6. | Laravel 11, FastAPI, MySQL |
+| [**Lembar**](https://github.com/muhamadivan1/lembar-tanya-dokumen) | Document Q&A where every answer points to the exact page and sentence. Access rights are applied inside the search query, outdated versions are flagged, and quality is scored on a 25-question set. Public repo holds the demo, docs, and code excerpts. | Next.js, FastAPI, pgvector |
+| [**Faktur Akuntansi**](https://github.com/muhamadivan1/faktur-akuntansi) | Invoicing and double-entry accounting. Journals are posted automatically and cannot be edited, months are closed in order, and nobody approves their own expense. | Laravel 13, Vue 3, TypeScript, MySQL |
+| [**Penerbitan Jurnal**](https://github.com/muhamadivan1/odoo-penerbitan-jurnal) | Six Odoo 19 modules for journal production alongside OJS: workload assignment, automatic LaTeX PDF checks, author corrections on the page, and publication fees. 107 automated tests. | Odoo 19, Python, OWL, PostgreSQL |
+| [**Helpdesk IT**](https://github.com/muhamadivan1/helpdesk-it) | Internal IT support tickets with SLAs counted in business hours, automatic assignment by workload, a knowledge base, and performance reports. | Laravel 13, Vue 3, TypeScript, MySQL |
+| [**Kasir Toko Mahyu**](https://github.com/muhamadivan1/kasir-toko-mahyu) | Point-of-sale app used daily in my family's store, built for non-technical users and three separate cash pools (retail, banking agent, building materials). | HTML, JavaScript |
+
+<details>
+<summary><b>More projects by area</b></summary>
+
+<br>
+
+**Business applications**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [CRM Penjualan](https://github.com/muhamadivan1/crm-penjualan) | B2B sales pipeline on a kanban board, quotations with discount approval, and win-rate reports | Laravel 13, Vue 3, MySQL |
+| [Inventori Gudang](https://github.com/muhamadivan1/inventori-gudang) | Multi-warehouse stock with purchase orders, transfers, stock counts, and moving-average cost | Laravel 13, Vue 3, MySQL |
+| [HRIS Lite](https://github.com/muhamadivan1/hris-cuti-kehadiran) | Leave requests with two-level approval, attendance, and monthly payroll recap | React, Express, PostgreSQL |
+| [SehatCare](https://github.com/muhamadivan1/sehatcare-hospital-dashboard) | Hospital dashboard with patient management and billing | Next.js 16, Supabase |
+| [SPMB Online](https://github.com/muhamadivan1/aplikasi-spmb) | School admissions: registration, verification, re-registration, and class placement | Google Apps Script |
+| [SuratTU](https://github.com/muhamadivan1/aplikasi-tata-usaha) | School correspondence with automatic numbering and PDF letters | Google Apps Script |
+| [KeuanganKu](https://github.com/muhamadivan1/aplikasi-keuangan) | Budgeting and financial reports on Google Sheets | Google Apps Script |
+
+**Power distribution** (fictional data)
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Pantau Distribusi](https://github.com/muhamadivan1/pantau-distribusi) | 20 kV feeder monitoring: multi-format telemetry, load alarms, SAIDI/SAIFI per IEEE 1366 | FastAPI, React |
+| [Posko Gangguan](https://github.com/muhamadivan1/posko-gangguan) | Outage tickets with nearest-crew dispatch and SLA monitoring | Go |
+| [Izin Kerja](https://github.com/muhamadivan1/izin-kerja) | Work permits with tiered approval, schedule clash checks, and safety checklists | Go, React |
+
+**AI and AIOps**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [AutoAdvisor](https://github.com/muhamadivan1/autoadvisor) | Car dealer chat that checks every price against the database before answering | Laravel 13, Gemini API |
+| [AIOps Telemetry Sentinel](https://github.com/muhamadivan1/huawei-aiops-telemetry-sentinel) | Normalizes router, cloud, and 5G telemetry, then detects incidents | Python, scikit-learn |
+| [AIOps Lab](https://github.com/muhamadivan1/aiops-lab) | Alarm correlation and root cause selection on synthetic network data | Python, JavaScript |
+
+**Personal productivity, study, and publishing**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Rutin](https://github.com/muhamadivan1/rutin) | Habit tracker with streaks, a yearly heatmap, and a REST API | Rust, Axum, HTMX |
+| [Saku](https://github.com/muhamadivan1/saku-money-tracker) | Mobile-first money tracker with multiple wallets | JavaScript, Tailwind CSS |
+| [Rekap Lamaran](https://github.com/muhamadivan1/rekap-lamaran) | Bilingual job application tracker with an Excel template | JavaScript |
+| [CPNS 2026](https://github.com/muhamadivan1/cpns-app) and [Latihan SKD](https://github.com/muhamadivan1/latihan-skd-cpns) | Civil service exam practice for web and mobile | JavaScript, Expo |
+| [Map Kuliah](https://github.com/muhamadivan1/map-kuliah) | Course file organizer with AI-assisted study tools | HTML, JavaScript |
+| [LaTeX Typesetting](https://github.com/muhamadivan1/portofolio-latex-jurnal) | Journal article typesetting, before and after, with a QC checklist | LaTeX, BibTeX |
+
+</details>
+
+Project stories and documentation: **[muhamadivan1.github.io](https://muhamadivan1.github.io)**
 
 ---
 
@@ -43,8 +112,11 @@ I also bring hands-on experience in project operations and HR, so I care about s
 
 **Backend & APIs**<br>
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-1C1C1C?style=flat-square&logo=drizzle&logoColor=C5F74F)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white)
 ![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=white)
@@ -60,6 +132,7 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 **Data & machine learning**<br>
@@ -69,13 +142,16 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
 **Databases**<br>
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Testing**<br>
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Pest](https://img.shields.io/badge/Pest-D93A7C?style=flat-square&logo=php&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
@@ -88,6 +164,7 @@ I also bring hands-on experience in project operations and HR, so I care about s
 
 **Design, docs & tools**<br>
 ![BPMN](https://img.shields.io/badge/BPMN-FF6600?style=flat-square)
+![TeX](https://img.shields.io/badge/TeX-008080?style=flat-square&logo=latex&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
@@ -103,29 +180,10 @@ I also bring hands-on experience in project operations and HR, so I care about s
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
 
-**Other**<br>
-![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
-![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
+🆕 **Recently picked up:** Odoo, Inertia.js, Pest, Playwright, Drizzle ORM, Express, TeX, Google Apps Script
 
-🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Axum, Tokio, Rust, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, FastAPI, Jest, Recharts, Matplotlib, Next.js
-
-<sub>Detected automatically from 38 public repositories by a GitHub Action. Last change: 26 Dec 2026.</sub>
+<sub>Detected automatically from 39 public repositories by a GitHub Action. Last change: 26 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
-
----
-
-### 📌 Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**Flowbeat**](https://github.com/muhamadivan1/flowbeat-tesis) | Master's thesis. API adapter with a canonical data model that integrates heterogeneous data from two Omron blood pressure monitors for remote patient monitoring. Built with Design Science Research, tested with PHPUnit and k6. | Laravel 11, REST API |
-| [**Pantau Distribusi**](https://github.com/muhamadivan1/pantau-distribusi) | Monitoring dashboard for 20 kV distribution feeders: multi-format telemetry ingestion, load alarms, outage records, and SAIDI/SAIFI per IEEE 1366. Fictional data. | FastAPI, React, SQLAlchemy |
-| [**AIOps Telemetry Sentinel**](https://github.com/muhamadivan1/huawei-aiops-telemetry-sentinel) | Normalizes router, cloud, and 5G RAN telemetry into one canonical model, detects incidents with Isolation Forest plus SLA guardrails, and emits webhook payloads for low-code workflows. | Python, scikit-learn |
-| [**AIOps Lab**](https://github.com/muhamadivan1/aiops-lab) | Explainable AIOps pipeline on synthetic network data: vendor adapters, z-score detection, topology-aware alarm correlation, and root cause selection. Compresses about 500 raw alarms into 3 incidents. | Python, JavaScript |
-| [**Desa Digital API**](https://github.com/muhamadivan1/Desa-Digital-API) | REST API for village digital services. | PHP, Laravel |
-| [**Kasir Toko Mahyu**](https://github.com/muhamadivan1/kasir-toko-mahyu) | Point-of-sale app used daily in my family's store, built for non-technical users and three separate cash pools (retail, banking agent, building materials). | HTML, JavaScript |
-
-More projects, documentation, and live demos: **[muhamadivan1.github.io](https://muhamadivan1.github.io)**
 
 ---
 
