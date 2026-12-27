@@ -112,11 +112,8 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 
 **Backend & APIs**<br>
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-1C1C1C?style=flat-square&logo=drizzle&logoColor=C5F74F)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white)
 ![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=white)
@@ -132,7 +129,6 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 **Data & machine learning**<br>
@@ -142,16 +138,13 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
 **Databases**<br>
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Testing**<br>
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Pest](https://img.shields.io/badge/Pest-D93A7C?style=flat-square&logo=php&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
@@ -164,7 +157,6 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 
 **Design, docs & tools**<br>
 ![BPMN](https://img.shields.io/badge/BPMN-FF6600?style=flat-square)
-![TeX](https://img.shields.io/badge/TeX-008080?style=flat-square&logo=latex&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
@@ -180,9 +172,13 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
 
-🆕 **Recently picked up:** Odoo, Inertia.js, Pest, Playwright, Drizzle ORM, Express, TeX, Google Apps Script
+**Other**<br>
+![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
+![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 
-<sub>Detected automatically from 39 public repositories by a GitHub Action. Last change: 26 Dec 2026.</sub>
+🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Rust, Tokio, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Recharts, Jest, Next.js, FastAPI, Matplotlib
+
+<sub>Detected automatically from 38 public repositories by a GitHub Action. Last change: 27 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
