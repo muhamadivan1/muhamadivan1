@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ivan 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Developer · Business Systems &amp; API Integration</b><br>
+  <b>Full-Stack Developer &amp; API Integration</b><br>
   Master of Information Systems, Telkom University · Bandung, Indonesia
 </p>
 
