@@ -197,7 +197,7 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 | IBM Granite for Software Development (3 credentials) | IBM SkillsBuild | 2025 |
 | Artificial Intelligence with Machine Learning in Java | Oracle Academy | 2024 |
 | Primavera P6 Professional Project Management Fundamentals | Oracle Academy | 2024 |
-| Generasi GIGIH 2.0, Frontend Engineering | YABB & GoTo | 2022 |
+| Generasi GIGIH 2.0, Frontend Engineering Track | YABB & GoTo | 2022 |
 | Memulai Pemrograman dengan Python | Dicoding | 2021 |
 
 ### 📚 Publications
