@@ -176,9 +176,9 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 ![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 
-🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Rust, Tokio, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Recharts, Jest, Next.js, FastAPI, Matplotlib
+🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Tokio, Axum, Rust, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, NumPy, Python, TypeScript, Jest, Matplotlib, Next.js, FastAPI, Recharts
 
-<sub>Detected automatically from 38 public repositories by a GitHub Action. Last change: 27 Dec 2026.</sub>
+<sub>Detected automatically from 38 public repositories by a GitHub Action. Last change: 28 Dec 2026.</sub>
 <!-- TECH-STACK:END -->
 
 ---
