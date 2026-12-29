@@ -53,7 +53,7 @@ My master's thesis, **Flowbeat**, brings readings from different medical devices
 
 <br>
 
-**Business applications**
+**Business Applications**
 
 | Project | What it does | Stack |
 |---|---|---|
