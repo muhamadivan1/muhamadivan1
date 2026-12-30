@@ -98,7 +98,7 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 
 ---
 
-### 🛠️ Tech stack
+### 🛠️ Tech Stack
 
 <!-- Bagian di antara dua penanda ini ditulis ulang otomatis oleh .github/workflows/tech-stack.yml. Jangan edit manual. Ubah .github/tech-stack.json bila ingin menambah tools. -->
 <!-- TECH-STACK:START -->
