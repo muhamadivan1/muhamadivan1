@@ -167,7 +167,7 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![UML](https://img.shields.io/badge/UML-2C2D72?style=flat-square&logo=uml&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**AI tools**<br>
+**AI Tools**<br>
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
