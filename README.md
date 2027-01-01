@@ -167,7 +167,7 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![UML](https://img.shields.io/badge/UML-2C2D72?style=flat-square&logo=uml&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**AI Tools**<br>
+**AI tools**<br>
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![IBM Granite](https://img.shields.io/badge/IBM_Granite-054ADA?style=flat-square&logo=ibm&logoColor=white)
@@ -176,9 +176,9 @@ Project stories and documentation: **[muhamadivan1.github.io](https://muhamadiva
 ![SCSS](https://img.shields.io/badge/SCSS-555555?style=flat-square)
 ![TeX](https://img.shields.io/badge/TeX-555555?style=flat-square)
 
-🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Tokio, Axum, Rust, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, Recharts, FastAPI, Jest, Next.js, Matplotlib
+🆕 **Recently picked up:** Odoo, Playwright, Express, TeX, Tokio, Rust, Axum, Docker, Go, GitHub Actions, Vitest, Render, SQLAlchemy, pandas, scikit-learn, pytest, BPMN, GitHub Pages, Python, NumPy, TypeScript, FastAPI, Matplotlib, Jest, Recharts, Next.js
 
-<sub>Detected automatically from 38 public repositories by a GitHub Action. Last change: 31 Dec 2026.</sub>
+<sub>Detected automatically from 38 public repositories by a GitHub Action. Last change: 01 Jan 2027.</sub>
 <!-- TECH-STACK:END -->
 
 ---
